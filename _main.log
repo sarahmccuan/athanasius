@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999993 (TeX Live 2022/dev/Debian) (preloaded format=xelatex 2025.9.6)  29 DEC 2025 20:27
+This is XeTeX, Version 3.141592653-2.6-0.999993 (TeX Live 2022/dev/Debian) (preloaded format=xelatex 2025.9.6)  29 DEC 2025 20:40
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -896,17 +896,21 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
 ] (./preface.tex
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 5.
+(Font)              <12> on input line 3.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 5.
+(Font)              <8> on input line 3.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 5.
+(Font)              <6> on input line 3.
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--10
+
+ []
+
 ) [2]
 LaTeX Info: Redefining \rmfamily on input line 120.
 LaTeX Info: Redefining \sffamily on input line 120.
 LaTeX Info: Redefining \ttfamily on input line 120.
-
-(./bedrock_outputs/section01.tex
+ (./bedrock_outputs/section01.tex
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <5> on input line 3.
 
@@ -1899,10 +1903,10 @@ Package rerunfilecheck Info: File `_main.out' has not changed.
 Here is how much of TeX's memory you used:
  19970 strings out of 476191
  402569 string characters out of 5812073
- 879423 words of memory out of 5000000
+ 879291 words of memory out of 5000000
  40340 multiletter control sequences out of 15000+600000
  474542 words of font info for 72 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 73i,11n,85p,10301b,685s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 73i,11n,85p,10301b,683s stack positions out of 5000i,500n,10000p,200000b,80000s
 
 Output written on _main.pdf (97 pages).
