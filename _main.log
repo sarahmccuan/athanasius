@@ -1,0 +1,1908 @@
+This is XeTeX, Version 3.141592653-2.6-0.999993 (TeX Live 2022/dev/Debian) (preloaded format=xelatex 2025.9.6)  29 DEC 2025 20:27
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**_main.tex
+(./_main.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-01-21>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2021/10/04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count181
+\c@section=\count182
+\c@subsection=\count183
+\c@subsubsection=\count184
+\c@paragraph=\count185
+\c@subparagraph=\count186
+\c@figure=\count187
+\c@table=\count188
+\abovecaptionskip=\skip47
+\belowcaptionskip=\skip48
+\bibindent=\dimen138
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2022-01-21 L3 programming layer (loader) 
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-xetex.def
+File: l3backend-xetex.def 2022-01-12 L3 backend support: XeTeX
+
+(|extractbb --version)
+\c__kernel_sys_dvipdfmx_version_int=\count189
+\l__color_backend_stack_int=\count190
+\g__color_backend_stack_int=\count191
+\g__graphics_track_int=\count192
+\l__pdf_internal_box=\box50
+\g__pdf_backend_object_int=\count193
+\g__pdf_backend_annotation_int=\count194
+\g__pdf_backend_link_int=\count195
+))
+Package: xparse 2022-01-12 L3 Experimental document command parser
+)
+Package: fontspec 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaTeX
+
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+Package: fontspec-xetex 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count196
+\l__fontspec_language_int=\count197
+\l__fontspec_strnum_int=\count198
+\l__fontspec_tmp_int=\count199
+\l__fontspec_tmpa_int=\count266
+\l__fontspec_tmpb_int=\count267
+\l__fontspec_tmpc_int=\count268
+\l__fontspec_em_int=\count269
+\l__fontspec_emdef_int=\count270
+\l__fontspec_strong_int=\count271
+\l__fontspec_strongdef_int=\count272
+\l__fontspec_tmpa_dim=\dimen139
+\l__fontspec_tmpb_dim=\dimen140
+\l__fontspec_tmpc_dim=\dimen141
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/polyglossia/polyglossia.sty
+Package: polyglossia 2021/04/12 v1.53 Modern multilingual typesetting with XeLa
+TeX and LuaLaTeX
+
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count273
+)
+(/usr/share/texlive/texmf-dist/tex/latex/makecmds/makecmds.sty
+Package: makecmds 2009/09/03 v1.0a extra command making commands
+)
+(/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2020/11/20 v2.8 package option processing (HA)
+
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks16
+\XKV@tempa@toks=\toks17
+
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/keyval.tex))
+\XKV@depth=\count274
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2020/03/06 v1.0d TeX engine tests
+)
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
+Package: l3keys2e 2022-01-12 LaTeX2e option processing using LaTeX3 keys
+)
+
+LaTeX hooks Warning: Generic hook 'file/after/tracklang.sty' is deprecated.
+(hooks)              Use hook 'file/tracklang.sty/after' instead.
+
+
+LaTeX hooks Warning: Generic hook 'package/after/bidi' is deprecated.
+(hooks)              Use hook 'package/bidi/after' instead.
+
+
+LaTeX hooks Warning: Generic hook 'package/after/luabidi' is deprecated.
+(hooks)              Use hook 'package/luabidi/after' instead.
+
+\xpg@normalclass=\XeTeXcharclass1
+(/usr/share/texlive/texmf-dist/tex/latex/polyglossia/gloss-latex.ldf
+File: gloss-latex.ldf polyglossia: module for default language
+The property list \polyglossia@langsetup contains the pairs (without outer
+braces):
+>  {latex/script}  =>  {latin}
+>  {latex/lcscript}  =>  {latin}
+>  {latex/scripttag}  =>  {}
+>  {latex/language}  =>  {Latex}
+>  {latex/langtag}  =>  {ENG}
+>  {latex/bcp47}  =>  {}
+>  {latex/hyphennames}  =>  {english}
+>  {latex/direction}  =>  {LR}
+>  {latex/hyphenmins}  =>  {2,3}
+>  {latex/frenchspacing}  =>  {false}
+>  {latex/indentfirst}  =>  {false}
+>  {latex/fontsetup}  =>  {true}
+>  {latex/envname}  =>  {latex}
+>  {latex/babelname}  =>  {latex}
+>  {latex/localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {latex/Localnumeral}  =>  {polyglossia@C@localnumeral}.
+)
+Package polyglossia Info: Default language is latex.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count275
+\Gm@cntv=\count276
+\c@Gm@tempcnt=\count277
+\Gm@bindingoffset=\dimen142
+\Gm@wd@mp=\dimen143
+\Gm@odd@mp=\dimen144
+\Gm@even@mp=\dimen145
+\Gm@layoutwidth=\dimen146
+\Gm@layoutheight=\dimen147
+\Gm@layouthoffset=\dimen148
+\Gm@layoutvoffset=\dimen149
+\Gm@dimlist=\toks18
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2021/01/28 v4.0.1 Extensive control of page headers and foote
+rs
+\f@nch@headwidth=\skip49
+\f@nch@O@elh=\skip50
+\f@nch@O@erh=\skip51
+\f@nch@O@olh=\skip52
+\f@nch@O@orh=\skip53
+\f@nch@O@elf=\skip54
+\f@nch@O@erf=\skip55
+\f@nch@O@olf=\skip56
+\f@nch@O@orf=\skip57
+)
+(/usr/share/texlive/texmf-dist/tex/latex/ragged2e/ragged2e.sty
+Package: ragged2e 2021/12/15 v3.1 ragged2e Package
+\CenteringLeftskip=\skip58
+\RaggedLeftLeftskip=\skip59
+\RaggedRightLeftskip=\skip60
+\CenteringRightskip=\skip61
+\RaggedLeftRightskip=\skip62
+\RaggedRightRightskip=\skip63
+\CenteringParfillskip=\skip64
+\RaggedLeftParfillskip=\skip65
+\RaggedRightParfillskip=\skip66
+\JustifyingParfillskip=\skip67
+\CenteringParindent=\skip68
+\RaggedLeftParindent=\skip69
+\RaggedRightParindent=\skip70
+\JustifyingParindent=\skip71
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2021-06-07 v7.00m Hypertext links for LaTeX
+
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+)
+(/usr/share/texlive/texmf-dist/tex/generic/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2019/12/15 v1.18 Key value parser (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2020-10-07 v3.14 Key value format for package options (HO)
+)
+\@linkdim=\dimen150
+\Hy@linkcounter=\count278
+\Hy@pagecounter=\count279
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2021-06-07 v7.00m Hyperref: PDFDocEncoding definition (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref-langpatches.def
+File: hyperref-langpatches.def 2021-06-07 v7.00m Hyperref: patches for babel la
+nguages
+)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)
+\Hy@SavedSpaceFactor=\count280
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2021-06-07 v7.00m Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Hyper figures OFF on input line 4192.
+Package hyperref Info: Link nesting OFF on input line 4197.
+Package hyperref Info: Hyper index ON on input line 4200.
+Package hyperref Info: Plain pages OFF on input line 4207.
+Package hyperref Info: Backreferencing OFF on input line 4212.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4445.
+\c@Hy@tempcnt=\count281
+
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip16
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4804.
+\XeTeXLinkMargin=\dimen151
+
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count282
+\Field@Width=\dimen152
+\Fld@charsize=\dimen153
+Package hyperref Info: Hyper figures OFF on input line 6076.
+Package hyperref Info: Link nesting OFF on input line 6081.
+Package hyperref Info: Hyper index ON on input line 6084.
+Package hyperref Info: backreferencing OFF on input line 6091.
+Package hyperref Info: Link coloring OFF on input line 6096.
+Package hyperref Info: Link coloring with OCG OFF on input line 6101.
+Package hyperref Info: PDF/A mode OFF on input line 6106.
+LaTeX Info: Redefining \ref on input line 6146.
+LaTeX Info: Redefining \pageref on input line 6150.
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count283
+\c@Item=\count284
+\c@Hfootnote=\count285
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hxetex.def
+File: hxetex.def 2021-06-07 v7.00m Hyperref driver for XeTeX
+
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\pdfm@box=\box51
+\c@Hy@AnnotLevel=\count286
+\HyField@AnnotCount=\count287
+\Fld@listcount=\count288
+\c@bookmark@seq@number=\count289
+
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2019/12/05 v1.9 Rerun checks for auxiliary files (HO)
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+86.
+)
+\Hy@SectionHShift=\skip72
+)
+(/usr/share/texlive/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2011/12/19 v6.7a set line spacing
+)
+(/usr/share/texlive/texmf-dist/tex/latex/reledmac/reledmac.sty
+Package: reledmac 2022/01/11 v2.39.0 typesetting critical editions
+
+(/usr/share/texlive/texmf-dist/tex/latex/xargs/xargs.sty
+Package: xargs 2008/03/22 v1.1  extended macro definitions  (mpg)
+\xargs@max=\count290
+\xargs@toksa=\toks19
+\xargs@toksb=\toks20
+)
+(/usr/share/texlive/texmf-dist/tex/latex/bigfoot/suffix.sty
+Package: suffix 2006/07/15 1.5a Variant command support
+)
+(/usr/share/texlive/texmf-dist/tex/generic/xstring/xstring.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xstring/xstring.tex
+\integerpart=\count291
+\decimalpart=\count292
+)
+Package: xstring 2021/07/21 v1.84 String manipulations (CT)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+)
+\@l@dtempcnta=\count293
+\@l@dtempcntb=\count294
+\l@dnumpstartsL=\count295
+\section@num=\count296
+\pausenumbering@page@num=\count297
+\led@toksa=\toks21
+\led@toksb=\toks22
+\line@margin=\count298
+\line@margin@columns=\count299
+\c@firstlinenum=\count300
+\c@linenumincrement=\count301
+\c@firstsublinenum=\count302
+\c@sublinenumincrement=\count303
+\lock@disp=\count304
+\sublock@disp=\count305
+\linenumsep=\skip73
+\line@num=\count306
+\subline@num=\count307
+\absline@num=\count308
+\@lock=\count309
+\sub@lock=\count310
+\page@num=\count311
+\endpage@num=\count312
+\endline@num=\count313
+\endsubline@num=\count314
+\this@section@page@num=\count315
+\@inputcheck=\read2
+\last@page@num=\count316
+\this@section@last@page@num=\count317
+\insert@count=\count318
+\linenum@out=\write3
+\@this@c@page=\count319
+\@edtext@level=\count320
+\c@edtext=\count321
+\edtext@notes=\count322
+\edtext@notes@start=\count323
+\raw@text=\box52
+\num@lines=\count324
+\one@line=\box53
+\par@line=\count325
+\pstarts@typeset@L=\count326
+\pstarts@read@L=\count327
+\c@pstart=\count328
+\ballast@count=\count329
+\c@ballast=\count330
+\@k=\count331
+\@h=\dimen154
+\printlines@count=\count332
+\old@hsize=\dimen155
+\footinsA=\insert252
+\c@footnoteA=\count333
+\footnoteA@reading=\count334
+\prevpageA@num=\count335
+\prevpageA@numR=\count336
+\footnoteA@parafootsepX=\count337
+\footinsB=\insert251
+\c@footnoteB=\count338
+\footnoteB@reading=\count339
+\prevpageB@num=\count340
+\prevpageB@numR=\count341
+\footnoteB@parafootsepX=\count342
+\c@par@page=\count343
+\c@line=\count344
+\c@subline=\count345
+\c@absline=\count346
+\sidenote@margin=\count347
+\l@dlp@rbox=\box54
+\l@drp@rbox=\box55
+\ledlsnotewidth=\dimen156
+\ledrsnotewidth=\dimen157
+\ledlsnotesep=\dimen158
+\ledrsnotesep=\dimen159
+\c@labidx=\count348
+\c@pageline=\count349
+\@edindex@fornote@=\count350
+\stanza@count=\count351
+\stanzaindentbase=\skip74
+\c@stanzaindentsrepetition=\count352
+\c@startstanzaindentsrepetition=\count353
+\stanza@modulo=\count354
+\c@stanza=\count355
+\@emptytoks=\toks23
+\l@denvbody=\toks24
+\l@dampcount=\count356
+\l@dcolcount=\count357
+\hilfsbox=\box56
+\hilfsskip=\skip75
+\Hilfsbox=\box57
+\hilfscount=\count358
+\dcoli=\dimen160
+\dcolii=\dimen161
+\dcoliii=\dimen162
+\dcoliv=\dimen163
+\dcolv=\dimen164
+\dcolvi=\dimen165
+\dcolvii=\dimen166
+\dcolviii=\dimen167
+\dcolix=\dimen168
+\dcolx=\dimen169
+\dcolxi=\dimen170
+\dcolxii=\dimen171
+\dcolxiii=\dimen172
+\dcolxiv=\dimen173
+\dcolxv=\dimen174
+\dcolxvi=\dimen175
+\dcolxvii=\dimen176
+\dcolxviii=\dimen177
+\dcolxix=\dimen178
+\dcolxx=\dimen179
+\dcolxxi=\dimen180
+\dcolxxii=\dimen181
+\dcolxxiii=\dimen182
+\dcolxxiv=\dimen183
+\dcolxxv=\dimen184
+\dcolxxvi=\dimen185
+\dcolxxvii=\dimen186
+\dcolxxviii=\dimen187
+\dcolxxix=\dimen188
+\dcolxxx=\dimen189
+\dcolerr=\dimen190
+\edtabcolsep=\skip76
+\edfilldimen=\dimen191
+\c@addcolcount=\count359
+\HILFSskip=\skip77
+\Hilfsskip=\skip78
+\tabhilfbox=\box58
+\tabHilfbox=\box59
+)
+(/usr/share/texlive/texmf-dist/tex/latex/polyglossia/gloss-english.ldf
+File: gloss-english.ldf polyglossia: module for english
+The property list \polyglossia@langsetup contains the pairs (without outer
+braces):
+>  {latex/script}  =>  {latin}
+>  {latex/lcscript}  =>  {latin}
+>  {latex/scripttag}  =>  {}
+>  {latex/language}  =>  {Latex}
+>  {latex/langtag}  =>  {ENG}
+>  {latex/bcp47}  =>  {}
+>  {latex/hyphennames}  =>  {english}
+>  {latex/direction}  =>  {LR}
+>  {latex/hyphenmins}  =>  {2,3}
+>  {latex/frenchspacing}  =>  {false}
+>  {latex/indentfirst}  =>  {false}
+>  {latex/fontsetup}  =>  {true}
+>  {latex/envname}  =>  {latex}
+>  {latex/babelname}  =>  {latex}
+>  {latex/localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {latex/Localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {english/script}  =>  {latin}
+>  {english/lcscript}  =>  {latin}
+>  {english/scripttag}  =>  {}
+>  {english/language}  =>  {English}
+>  {english/langtag}  =>  {ENG}
+>  {english/bcp47}  =>  {en-US}
+>  {english/hyphennames}  =>  {english,american,usenglish,USenglish}
+>  {english/direction}  =>  {LR}
+>  {english/hyphenmins}  =>  {2,3}
+>  {english/frenchspacing}  =>  {false}
+>  {english/indentfirst}  =>  {false}
+>  {english/fontsetup}  =>  {true}
+>  {english/envname}  =>  {english}
+>  {english/babelname}  =>  {english}
+>  {english/localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {english/Localnumeral}  =>  {polyglossia@C@localnumeral}.
+Package polyglossia Info: Option: English, variant=american.
+)
+Package polyglossia Info: Default language is english.
+
+(/usr/share/texlive/texmf-dist/tex/latex/polyglossia/gloss-greek.ldf
+File: gloss-greek.ldf polyglossia: module for greek
+The property list \polyglossia@langsetup contains the pairs (without outer
+braces):
+>  {latex/script}  =>  {latin}
+>  {latex/lcscript}  =>  {latin}
+>  {latex/scripttag}  =>  {}
+>  {latex/language}  =>  {Latex}
+>  {latex/langtag}  =>  {ENG}
+>  {latex/bcp47}  =>  {}
+>  {latex/hyphennames}  =>  {english}
+>  {latex/direction}  =>  {LR}
+>  {latex/hyphenmins}  =>  {2,3}
+>  {latex/frenchspacing}  =>  {false}
+>  {latex/indentfirst}  =>  {false}
+>  {latex/fontsetup}  =>  {true}
+>  {latex/envname}  =>  {latex}
+>  {latex/babelname}  =>  {latex}
+>  {latex/localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {latex/Localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {english/script}  =>  {latin}
+>  {english/lcscript}  =>  {latin}
+>  {english/scripttag}  =>  {}
+>  {english/language}  =>  {English}
+>  {english/langtag}  =>  {ENG}
+>  {english/bcp47}  =>  {en-US}
+>  {english/hyphennames}  =>  {english,american,usenglish,USenglish}
+>  {english/direction}  =>  {LR}
+>  {english/hyphenmins}  =>  {2,3}
+>  {english/frenchspacing}  =>  {false}
+>  {english/indentfirst}  =>  {false}
+>  {english/fontsetup}  =>  {true}
+>  {english/envname}  =>  {english}
+>  {english/babelname}  =>  {american}
+>  {english/localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {english/Localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {greek/script}  =>  {Greek}
+>  {greek/lcscript}  =>  {greek}
+>  {greek/scripttag}  =>  {grek}
+>  {greek/language}  =>  {Greek}
+>  {greek/langtag}  =>  {ELL}
+>  {greek/bcp47}  =>  {el-monoton}
+>  {greek/hyphennames}  =>  {}
+>  {greek/direction}  =>  {LR}
+>  {greek/hyphenmins}  =>  {2,3}
+>  {greek/frenchspacing}  =>  {true}
+>  {greek/indentfirst}  =>  {true}
+>  {greek/fontsetup}  =>  {true}
+>  {greek/envname}  =>  {greek}
+>  {greek/babelname}  =>  {greek}
+>  {greek/localnumeral}  =>  {greeknumerals}
+>  {greek/Localnumeral}  =>  {Greeknumerals}.
+
+(/usr/share/texlive/texmf-dist/tex/latex/polyglossia/xgreek-fixes.def)
+Package polyglossia Info: Option: Monotonic Greek.
+\@attic@num=\count360
+)
+(/usr/share/texlive/texmf-dist/tex/latex/polyglossia/gloss-latin.ldf
+File: gloss-latin.ldf polyglossia: module for Latin v.2.3 2020-03-08
+The property list \polyglossia@langsetup contains the pairs (without outer
+braces):
+>  {latex/script}  =>  {latin}
+>  {latex/lcscript}  =>  {latin}
+>  {latex/scripttag}  =>  {}
+>  {latex/language}  =>  {Latex}
+>  {latex/langtag}  =>  {ENG}
+>  {latex/bcp47}  =>  {}
+>  {latex/hyphennames}  =>  {english}
+>  {latex/direction}  =>  {LR}
+>  {latex/hyphenmins}  =>  {2,3}
+>  {latex/frenchspacing}  =>  {false}
+>  {latex/indentfirst}  =>  {false}
+>  {latex/fontsetup}  =>  {true}
+>  {latex/envname}  =>  {latex}
+>  {latex/babelname}  =>  {latex}
+>  {latex/localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {latex/Localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {english/script}  =>  {latin}
+>  {english/lcscript}  =>  {latin}
+>  {english/scripttag}  =>  {}
+>  {english/language}  =>  {English}
+>  {english/langtag}  =>  {ENG}
+>  {english/bcp47}  =>  {en-US}
+>  {english/hyphennames}  =>  {english,american,usenglish,USenglish}
+>  {english/direction}  =>  {LR}
+>  {english/hyphenmins}  =>  {2,3}
+>  {english/frenchspacing}  =>  {false}
+>  {english/indentfirst}  =>  {false}
+>  {english/fontsetup}  =>  {true}
+>  {english/envname}  =>  {english}
+>  {english/babelname}  =>  {american}
+>  {english/localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {english/Localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {greek/script}  =>  {Greek}
+>  {greek/lcscript}  =>  {greek}
+>  {greek/scripttag}  =>  {grek}
+>  {greek/language}  =>  {Greek}
+>  {greek/langtag}  =>  {ELL}
+>  {greek/bcp47}  =>  {el-monoton}
+>  {greek/hyphennames}  =>  {}
+>  {greek/direction}  =>  {LR}
+>  {greek/hyphenmins}  =>  {2,3}
+>  {greek/frenchspacing}  =>  {true}
+>  {greek/indentfirst}  =>  {true}
+>  {greek/fontsetup}  =>  {true}
+>  {greek/envname}  =>  {greek}
+>  {greek/babelname}  =>  {greek}
+>  {greek/localnumeral}  =>  {greeknumerals}
+>  {greek/Localnumeral}  =>  {Greeknumerals}
+>  {latin/script}  =>  {latin}
+>  {latin/lcscript}  =>  {latin}
+>  {latin/scripttag}  =>  {}
+>  {latin/language}  =>  {Latin}
+>  {latin/langtag}  =>  {LAT}
+>  {latin/bcp47}  =>  {la}
+>  {latin/hyphennames}  =>  {}
+>  {latin/direction}  =>  {LR}
+>  {latin/hyphenmins}  =>  {2,2}
+>  {latin/frenchspacing}  =>  {true}
+>  {latin/indentfirst}  =>  {false}
+>  {latin/fontsetup}  =>  {true}
+>  {latin/envname}  =>  {latin}
+>  {latin/babelname}  =>  {latin}
+>  {latin/localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {latin/Localnumeral}  =>  {polyglossia@C@localnumeral}.
+\g_polyglossia_latin_question_exclamation_class=\XeTeXcharclass2
+\g_polyglossia_latin_colon_semicolon_class=\XeTeXcharclass3
+\g_polyglossia_latin_opening_guillemet_class=\XeTeXcharclass4
+\g_polyglossia_latin_closing_guillemet_class=\XeTeXcharclass5
+\g_polyglossia_latin_opening_bracket_class=\XeTeXcharclass6
+\g_polyglossia_latin_closing_bracket_class=\XeTeXcharclass7
+
+Package polyglossia Info: Activating Latin language variant "modern" on line
+(polyglossia)             601.
+
+
+Package polyglossia Info: Activating hyphenation patterns for modern Latin on
+(polyglossia)             line 601.
+
+
+(/usr/share/texlive/texmf-dist/tex/latex/polyglossia/babelsh.def
+File: babelsh.def 2019/09/30 Babel common definitions for shorthands
+ Taken verbatim from babel files (2019/09/27 v3.34)
+)
+Package polyglossia Info: Making " an active character on input line 613.
+Package polyglossia Info: Making ' an active character on input line 614.
+Package polyglossia Info: Making ^ an active character on input line 615.
+Package polyglossia Info: Making = an active character on input line 616.
+)
+
+Package fontspec Info: Font family 'LinuxLibertineO(0)' created for font
+(fontspec)             'Linux Libertine O' with options [Ligatures=TeX].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Linux Libertine
+(fontspec)             O/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: <->"Linux
+(fontspec)             Libertine
+(fontspec)             O/OT:script=latn;language=dflt;+smcp;mapping=tex-text;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"Linux Libertine
+(fontspec)             O/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: <->"Linux
+(fontspec)             Libertine
+(fontspec)             O/B/OT:script=latn;language=dflt;+smcp;mapping=tex-text;
+"
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->"Linux Libertine
+(fontspec)             O/I/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->"Linux Libertine
+(fontspec)             O/I/OT:script=latn;language=dflt;+smcp;mapping=tex-text;
+"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->"Linux
+(fontspec)             Libertine
+(fontspec)             O/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->"Linux Libertine
+(fontspec)             O/BI/OT:script=latn;language=dflt;+smcp;mapping=tex-text
+;"
+
+
+Package fontspec Info: Font family 'LinuxLibertineO(1)' created for font
+(fontspec)             'Linux Libertine O' with options [].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Linux Libertine
+(fontspec)             O/OT:script=latn;language=dflt;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: <->"Linux
+(fontspec)             Libertine O/OT:script=latn;language=dflt;+smcp;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"Linux Libertine
+(fontspec)             O/B/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: <->"Linux
+(fontspec)             Libertine O/B/OT:script=latn;language=dflt;+smcp;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->"Linux Libertine
+(fontspec)             O/I/OT:script=latn;language=dflt;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->"Linux Libertine
+(fontspec)             O/I/OT:script=latn;language=dflt;+smcp;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->"Linux
+(fontspec)             Libertine O/BI/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->"Linux Libertine
+(fontspec)             O/BI/OT:script=latn;language=dflt;+smcp;"
+
+
+(/usr/share/texlive/texmf-dist/tex/latex/bigfoot/perpage.sty
+Package: perpage 2014/10/25 2.0 Reset/sort counters per page
+\c@abspage=\count361
+)
+\c@pp@a@footnoteA=\count362
+\c@pp@a@footnoteB=\count363
+ (./_main.aux
+LaTeX Info: Redefining \rmfamily on input line 24.
+LaTeX Info: Redefining \sffamily on input line 24.
+LaTeX Info: Redefining \ttfamily on input line 24.
+LaTeX Info: Redefining \rmfamily on input line 32.
+LaTeX Info: Redefining \sffamily on input line 32.
+LaTeX Info: Redefining \ttfamily on input line 32.
+LaTeX Info: Redefining \rmfamily on input line 4395.
+LaTeX Info: Redefining \sffamily on input line 4395.
+LaTeX Info: Redefining \ttfamily on input line 4395.
+)
+\openout1 = `_main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 110.
+LaTeX Font Info:    ... okay on input line 110.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 110.
+LaTeX Font Info:    ... okay on input line 110.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 110.
+LaTeX Font Info:    ... okay on input line 110.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 110.
+LaTeX Font Info:    ... okay on input line 110.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 110.
+LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 1
+10.
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/ts1cmr.fd
+File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
+)
+LaTeX Font Info:    ... okay on input line 110.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 110.
+LaTeX Font Info:    ... okay on input line 110.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 110.
+LaTeX Font Info:    ... okay on input line 110.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 110.
+LaTeX Font Info:    ... okay on input line 110.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 110.
+LaTeX Font Info:    ... okay on input line 110.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 110.
+LaTeX Font Info:    ... okay on input line 110.
+
+Package fontspec Info: Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup4
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 110.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 110.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 110.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 110.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 110.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 110.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 110.
+LaTeX Font Info:    Redeclaring math accent \check on input line 110.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 110.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 110.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \colon on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 110.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 110.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 110.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 110.
+
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/LinuxLibertineO(0)/m/n on input line
+ 110.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 110.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/LinuxLibertineO(0)/m/n on input lin
+e 110.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/LinuxLibertineO(0)/m/n --> TU/LinuxLibertineO(0)/m/n
+ on input line 110.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/LinuxLibertineO(0)/m/it on input li
+ne 110.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/LinuxLibertineO(0)/b/n on input lin
+e 110.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 110.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 110.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/LinuxLibertineO(0)/m/n --> TU/LinuxLibertineO(0)/b/n
+ on input line 110.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/LinuxLibertineO(0)/b/it on input l
+ine 110.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 110.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 110.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(72.26999pt, 452.9679pt, 72.26999pt)
+* v-part:(T,H,B)=(72.26999pt, 700.50687pt, 72.26999pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=452.9679pt
+* \textheight=700.50687pt
+* \oddsidemargin=0.0pt
+* \evensidemargin=0.0pt
+* \topmargin=-37.0pt
+* \headheight=16.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=35.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package hyperref Info: Link coloring OFF on input line 110.
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
+
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count364
+)
+LaTeX Info: Redefining \ref on input line 110.
+LaTeX Info: Redefining \pageref on input line 110.
+LaTeX Info: Redefining \nameref on input line 110.
+
+(./_main.out) (./_main.out)
+\@outlinefile=\write4
+\openout4 = `_main.out'.
+
+LaTeX Info: Redefining \rmfamily on input line 110.
+LaTeX Info: Redefining \sffamily on input line 110.
+LaTeX Info: Redefining \ttfamily on input line 110.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <14.4> on input line 114.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 114.
+ [1
+
+] (./preface.tex
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 5.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 5.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 5.
+) [2]
+LaTeX Info: Redefining \rmfamily on input line 120.
+LaTeX Info: Redefining \sffamily on input line 120.
+LaTeX Info: Redefining \ttfamily on input line 120.
+
+(./bedrock_outputs/section01.tex
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 3.
+
+Underfull \hbox (badness 2617) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐνανθρώπησις, \TU/LinuxLibertineO(1)
+/m/it/10 incarnation, becoming human,
+ []
+
+
+Underfull \hbox (badness 4967) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 μεταπείθω, \TU/LinuxLibertineO(1)/m/
+it/10 change someone's mind, persuade,
+ []
+
+
+Overfull \hbox (15.54752pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 προερῶ/προλέγω, \TU/LinuxLibertineO(
+1)/m/it/10 say beforehand, previously mention,
+ []
+
+
+Underfull \hbox (badness 1852) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 φανέρωσις, \TU/LinuxLibertineO(1)/m/
+it/10 manifestation, revelation, \TU/LinuxLibertineO(1)/m/n/10 gen. sg.
+ []
+
+) (./bedrock_outputs/section02.tex
+Underfull \vbox (badness 5878) has occurred while \output is active []
+
+ [3]
+Underfull \hbox (badness 1902) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 προϋπόκειμαι, \TU/LinuxLibertineO(1)
+/m/it/10 pre-existing, lying before, \TU/LinuxLibertineO(1)/m/n/10 pres.
+ []
+
+
+Underfull \hbox (badness 1852) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 περιλαμβάνω, \TU/LinuxLibertineO(1)/
+m/it/10 comprehending, embracing, \TU/LinuxLibertineO(1)/m/n/10 aor.
+ []
+
+) (./bedrock_outputs/section03.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [4]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [5])
+(./bedrock_outputs/section04.tex
+Underfull \vbox (badness 2103) has occurred while \output is active []
+
+ [6]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [7]
+Underfull \hbox (badness 2617) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐνανθρώπησις, \TU/LinuxLibertineO(1)
+/m/it/10 incarnation, becoming human,
+ []
+
+
+Underfull \hbox (badness 1112) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐπιφάνεια, \TU/LinuxLibertineO(1)/m/
+it/10 appearance, manifestation, \TU/LinuxLibertineO(1)/m/n/10 gen. sg.
+ []
+
+
+Underfull \hbox (badness 3088) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 παράβασις, \TU/LinuxLibertineO(1)/m/
+it/10 transgression, violation, \TU/LinuxLibertineO(1)/m/n/10 nom. sg.
+ []
+
+
+Overfull \hbox (1.57921pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἄφθαρτος, \TU/LinuxLibertineO(1)/m/i
+t/10 incorruptible, immortal, \TU/LinuxLibertineO(1)/m/n/10 nom. sg. masc.| 
+ []
+
+) (./bedrock_outputs/section05.tex
+Overfull \vbox (0.39124pt too high) has occurred while \output is active []
+
+
+[8]
+Overfull \hbox (2.9125pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐπεκτείνω, \TU/LinuxLibertineO(1)/m/
+it/10 extending themselves, progressing, \TU/LinuxLibertineO(1)/m/n/10 pres.
+ []
+
+
+Underfull \hbox (badness 2894) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 παρανομία, \TU/LinuxLibertineO(1)/m/
+it/10 lawlessness, transgression, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+
+Overfull \hbox (0.68251pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 κατεργάζομαι, \TU/LinuxLibertineO(1)
+/m/it/10 committing, performing, \TU/LinuxLibertineO(1)/m/n/10 pres. mid.
+ []
+
+
+Underfull \hbox (badness 2376) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀπολαμβάνω, \TU/LinuxLibertineO(1)/m
+/it/10 receiving back, \TU/LinuxLibertineO(1)/m/n/10 pres. act. ptcp.
+ []
+
+) (./bedrock_outputs/section06.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [9]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [10]
+Underfull \hbox (badness 1019) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 φθείρω, \TU/LinuxLibertineO(1)/m/it/
+10 being destroyed, perishing, \TU/LinuxLibertineO(1)/m/n/10 pres. pass.
+ []
+
+
+Underfull \hbox (badness 3439) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἤπερ, \TU/LinuxLibertineO(1)/m/it/10
+ than indeed, rather than, \TU/LinuxLibertineO(1)/m/n/10 comparative
+ []
+
+) (./bedrock_outputs/section07.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [11]
+Underfull \vbox (badness 5878) has occurred while \output is active []
+
+ [12]
+Underfull \hbox (badness 3240) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀφθαρσία, \TU/LinuxLibertineO(1)/m/i
+t/10 incorruption, immortality, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+
+Overfull \hbox (3.74756pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀνακαλέω, \TU/LinuxLibertineO(1)/m/i
+t/10 call back, restore, \TU/LinuxLibertineO(1)/m/n/10 3rd sg. pres. mid./pass.
+
+ []
+
+) (./bedrock_outputs/section08.tex [13]
+Underfull \hbox (badness 3058) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 συγκαταβαίνω, \TU/LinuxLibertineO(1)
+/m/it/10 come down with, condescend,
+ []
+
+
+Overfull \hbox (8.5459pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 παραφανίζω, \TU/LinuxLibertineO(1)/m
+/it/10 perish, vanish, \TU/LinuxLibertineO(1)/m/n/10 3rd sg. impf. mid./pass.
+ []
+
+
+Underfull \hbox (badness 1552) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 οἰκτείρω, \TU/LinuxLibertineO(1)/m/i
+t/10 have compassion on, pity, \TU/LinuxLibertineO(1)/m/n/10 nom. sg.
+ []
+
+
+Underfull \hbox (badness 1852) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἰδιοποίησις, \TU/LinuxLibertineO(1)/
+m/it/10 appropriation, making one's own,
+ []
+
+
+Underfull \hbox (badness 1102) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐξαφανίζω, \TU/LinuxLibertineO(1)/m/
+it/10 cause to vanish, destroy, \TU/LinuxLibertineO(1)/m/n/10 nom. sg.
+ []
+
+) (./bedrock_outputs/section09.tex
+Underfull \vbox (badness 4254) has occurred while \output is active []
+
+ [14]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [15]
+Underfull \hbox (badness 1308) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 συνοράω, \TU/LinuxLibertineO(1)/m/it
+/10 perceive, understand, \TU/LinuxLibertineO(1)/m/n/10 aor. act. ptcp.
+ []
+
+) (./bedrock_outputs/section10.tex
+Overfull \vbox (0.39124pt too high) has occurred while \output is active []
+
+
+[16]) (./bedrock_outputs/section11.tex [17]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [18]
+Underfull \hbox (badness 1442) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀσώματος, \TU/LinuxLibertineO(1)/m/i
+t/10 incorporeal, without body, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+
+Underfull \hbox (badness 2020) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ποιέω, \TU/LinuxLibertineO(1)/m/it/1
+0 make, create, \TU/LinuxLibertineO(1)/m/n/10 perf. pass. ptcp. dat. pl.
+ []
+
+
+Underfull \hbox (badness 3439) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 τοσοῦτος, \TU/LinuxLibertineO(1)/m/i
+t/10 so much, so great, \TU/LinuxLibertineO(1)/m/n/10 acc. sg. neut.
+ []
+
+
+Underfull \hbox (badness 1092) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 μαντεῖον, \TU/LinuxLibertineO(1)/m/i
+t/10 oracle, place of divination, \TU/LinuxLibertineO(1)/m/n/10 nom. pl.
+ []
+
+) (./bedrock_outputs/section12.tex
+Underfull \vbox (badness 2103) has occurred while \output is active []
+
+ [19]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [20]
+Underfull \hbox (badness 1688) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 φιλανθρωπία, \TU/LinuxLibertineO(1)/
+m/it/10 love for humanity, benevolence,
+ []
+
+) (./bedrock_outputs/section13.tex [21]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [22])
+(./bedrock_outputs/section14.tex
+Overfull \vbox (0.39124pt too high) has occurred while \output is active []
+
+
+[23]
+Overfull \hbox (3.62587pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 μεταπείθω, \TU/LinuxLibertineO(1)/m/
+it/10 change the mind of, persuade otherwise,
+ []
+
+) (./bedrock_outputs/section15.tex
+Overfull \vbox (0.38016pt too high) has occurred while \output is active []
+
+
+[24]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [25]
+Underfull \hbox (badness 3058) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 συγκαταβαίνω, \TU/LinuxLibertineO(1)
+/m/it/10 condescend, come down with,
+ []
+
+
+Underfull \hbox (badness 1173) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀποστρέφω, \TU/LinuxLibertineO(1)/m/
+it/10 turn away from, \TU/LinuxLibertineO(1)/m/n/10 aor. pass. ptcp.
+ []
+
+
+Underfull \hbox (badness 2538) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 προσλαμβάνω, \TU/LinuxLibertineO(1)/
+m/it/10 engaging, drawing to himself,
+ []
+
+
+Overfull \hbox (4.19919pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 προλαμβάνω, \TU/LinuxLibertineO(1)/m
+/it/10 be seized beforehand, be preoccupied,
+ []
+
+
+Underfull \hbox (badness 1303) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐπισκιάζω, \TU/LinuxLibertineO(1)/m/
+it/10 overshadow, eclipse, \TU/LinuxLibertineO(1)/m/n/10 aor. act. ptcp.
+ []
+
+) (./bedrock_outputs/section16.tex
+Underfull \vbox (badness 4254) has occurred while \output is active []
+
+ [26]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [27]
+Underfull \hbox (badness 2617) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐνανθρώπησις, \TU/LinuxLibertineO(1)
+/m/it/10 incarnation, becoming human,
+ []
+
+) (./bedrock_outputs/section17.tex
+Underfull \vbox (badness 2103) has occurred while \output is active []
+
+ [28]
+Underfull \hbox (badness 2343) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 παράδοξος, \TU/LinuxLibertineO(1)/m/
+it/10 marvelous, strange, \TU/LinuxLibertineO(1)/m/n/10 nom./acc. sg.
+ []
+
+) (./bedrock_outputs/section18.tex [29]
+Underfull \hbox (badness 1515) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 διακοσμέω, \TU/LinuxLibertineO(1)/m/
+it/10 ordering, arranging, \TU/LinuxLibertineO(1)/m/n/10 pres. act. ptc.
+ []
+
+
+Underfull \hbox (badness 4378) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 τυγχάνω, \TU/LinuxLibertineO(1)/m/it
+/10 one happening upon, any ordinary
+ []
+
+
+Overfull \hbox (7.80585pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἄπορος, \TU/LinuxLibertineO(1)/m/it/
+10 without resources, poor, \TU/LinuxLibertineO(1)/m/n/10 gen. pl. masc./neut.|
+ 
+ []
+
+
+Underfull \hbox (badness 1521) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 εὐπορέω, \TU/LinuxLibertineO(1)/m/it
+/10 providing abundance, \TU/LinuxLibertineO(1)/m/n/10 pres. act. ptc.
+ []
+
+) (./bedrock_outputs/section19.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [30]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [31]
+Underfull \hbox (badness 2564) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀκόλουθος, \TU/LinuxLibertineO(1)/m/
+it/10 fitting, appropriate, \TU/LinuxLibertineO(1)/m/n/10 nom./acc. sg.
+ []
+
+
+Underfull \hbox (badness 2269) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 κεφάλαιον, \TU/LinuxLibertineO(1)/m/
+it/10 main point, essence, \TU/LinuxLibertineO(1)/m/n/10 nom./acc. sg.
+ []
+
+) (./bedrock_outputs/section20.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [32]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [33]
+Underfull \hbox (badness 1112) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐπιφάνεια, \TU/LinuxLibertineO(1)/m/
+it/10 appearance, manifestation, \TU/LinuxLibertineO(1)/m/n/10 gen. sg.
+ []
+
+
+Underfull \hbox (badness 3240) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀφθαρσία, \TU/LinuxLibertineO(1)/m/i
+t/10 incorruption, immortality, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+
+Underfull \hbox (badness 2343) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἄφθαρτος, \TU/LinuxLibertineO(1)/m/i
+t/10 incorruptible, imperishable, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+) (./bedrock_outputs/section21.tex
+Underfull \vbox (badness 2096) has occurred while \output is active []
+
+ [34]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [35])
+(./bedrock_outputs/section22.tex [36]
+Underfull \hbox (badness 2343) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἄφθαρτος, \TU/LinuxLibertineO(1)/m/i
+t/10 incorruptible, imperishable, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+) (./bedrock_outputs/section23.tex
+Overfull \vbox (4.23834pt too high) has occurred while \output is active []
+
+
+[37]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [38])
+(./bedrock_outputs/section24.tex
+Underfull \vbox (badness 2096) has occurred while \output is active []
+
+ [39])
+(./bedrock_outputs/section25.tex [40]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [41]
+Underfull \hbox (badness 2150) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 φιλόνεικος, \TU/LinuxLibertineO(1)/m
+/it/10 contentious, quarrelsome, \TU/LinuxLibertineO(1)/m/n/10 nom. sg.
+ []
+
+) (./bedrock_outputs/section26.tex
+Underfull \vbox (badness 7540) has occurred while \output is active []
+
+ [42]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [43]
+Underfull \hbox (badness 2376) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 τρόπαιον, \TU/LinuxLibertineO(1)/m/i
+t/10 trophy, victory monument, \TU/LinuxLibertineO(1)/m/n/10 acc. pl.
+ []
+
+
+Underfull \hbox (badness 2343) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἄφθαρτος, \TU/LinuxLibertineO(1)/m/i
+t/10 incorruptible, imperishable, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+) (./bedrock_outputs/section27.tex [44]
+Underfull \hbox (badness 2922) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 καταπατέω, \TU/LinuxLibertineO(1)/m/
+it/10 trample down, trample underfoot,
+ []
+
+) (./bedrock_outputs/section28.tex [45]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [46]
+Overfull \hbox (1.40923pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἆρα, interrogative particle introduc
+ing a question| 
+ []
+
+) (./bedrock_outputs/section29.tex [47]) (./bedrock_outputs/section30.tex
+Underfull \vbox (badness 2103) has occurred while \output is active []
+
+ [48]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [49])
+(./bedrock_outputs/section31.tex [50]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [51]
+Underfull \hbox (badness 1769) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀποκαλύπτω, \TU/LinuxLibertineO(1)/m
+/it/10 reveal, disclose, \TU/LinuxLibertineO(1)/m/n/10 nom. sg. masc.
+ []
+
+) (./bedrock_outputs/section32.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [52]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [53]
+Underfull \hbox (badness 1152) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀναντίρρητος, \TU/LinuxLibertineO(1)
+/m/it/10 undeniable, irrefutable, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+
+Underfull \hbox (badness 1221) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀντιλαμβάνω, \TU/LinuxLibertineO(1)/
+m/it/10 perceive, grasp, \TU/LinuxLibertineO(1)/m/n/10 nom. sg. masc.
+ []
+
+
+Underfull \hbox (badness 2351) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀντιλέγω, \TU/LinuxLibertineO(1)/m/i
+t/10 speak against, contradict, \TU/LinuxLibertineO(1)/m/n/10 nom. pl.
+ []
+
+
+Underfull \hbox (badness 3240) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀφθαρσία, \TU/LinuxLibertineO(1)/m/i
+t/10 incorruption, immortality, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+
+Underfull \hbox (badness 1975) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 τρόπαιον, \TU/LinuxLibertineO(1)/m/i
+t/10 trophy, victory monument, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+) (./bedrock_outputs/section33.tex
+Overfull \vbox (0.39124pt too high) has occurred while \output is active []
+
+
+[54]
+Underfull \hbox (badness 2617) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐνανθρώπησις, \TU/LinuxLibertineO(1)
+/m/it/10 incarnation, becoming human,
+ []
+
+
+Underfull \hbox (badness 2181) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 θεόπνευστος, \TU/LinuxLibertineO(1)/
+m/it/10 God-breathed, inspired, \TU/LinuxLibertineO(1)/m/n/10 gen. sg.
+ []
+
+) (./bedrock_outputs/section34.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [55]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [56]
+Underfull \hbox (badness 1033) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 σημαίνω, \TU/LinuxLibertineO(1)/m/it
+/10 indicate, make known, \TU/LinuxLibertineO(1)/m/n/10 3rd sg. pres.
+ []
+
+) (./bedrock_outputs/section35.tex [57]
+Underfull \hbox (badness 1845) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀπαρασήμαντος, \TU/LinuxLibertineO(1
+)/m/it/10 unmarked, unnoted, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+) (./bedrock_outputs/section36.tex [58]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [59]
+Underfull \hbox (badness 2393) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 διερευνάω, \TU/LinuxLibertineO(1)/m/
+it/10 search through, examine, \TU/LinuxLibertineO(1)/m/n/10 nom. pl.
+ []
+
+
+Underfull \hbox (badness 4859) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 θαυμαστός, \TU/LinuxLibertineO(1)/m/
+it/10 wonderful, remarkable, \TU/LinuxLibertineO(1)/m/n/10 nom. sg.
+ []
+
+
+Overfull \hbox (5.27919pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀντιπαρατάσσομαι, \TU/LinuxLibertine
+O(1)/m/it/10 array in battle against, oppose,
+ []
+
+) (./bedrock_outputs/section37.tex [60]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [61]
+Underfull \hbox (badness 1881) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 τελειόω, \TU/LinuxLibertineO(1)/m/it
+/10 complete, bring to end, \TU/LinuxLibertineO(1)/m/n/10 3rd sg. perf.
+ []
+
+
+Underfull \hbox (badness 2158) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀδιήγητος, \TU/LinuxLibertineO(1)/m/
+it/10 indescribable, unutterable, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+
+Underfull \hbox (badness 1112) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐπιφάνεια, \TU/LinuxLibertineO(1)/m/
+it/10 appearance, manifestation, \TU/LinuxLibertineO(1)/m/n/10 gen. sg.
+ []
+
+
+Underfull \hbox (badness 2376) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 τρόπαιον, \TU/LinuxLibertineO(1)/m/i
+t/10 trophy, victory monument, \TU/LinuxLibertineO(1)/m/n/10 acc. pl.
+ []
+
+) (./bedrock_outputs/section38.tex [62]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [63])
+(./bedrock_outputs/section39.tex
+Underfull \vbox (badness 7540) has occurred while \output is active []
+
+ [64]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [65]
+Overfull \hbox (8.59917pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀναιδεύομαι, \TU/LinuxLibertineO(1)/
+m/it/10 to behave shamelessly, \TU/LinuxLibertineO(1)/m/n/10 pres. mid./pass.
+ []
+
+
+Overfull \hbox (9.17584pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 φαίνω, \TU/LinuxLibertineO(1)/m/it/1
+0 what is evident, appearances, \TU/LinuxLibertineO(1)/m/n/10 pres. mid./pass.
+ []
+
+) (./bedrock_outputs/section40.tex
+Underfull \vbox (badness 2096) has occurred while \output is active []
+
+ [66]
+Underfull \hbox (badness 2828) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 αὐτοδικαιοσύνη, \TU/LinuxLibertineO(
+1)/m/it/10 righteousness itself, \TU/LinuxLibertineO(1)/m/n/10 nom. sg.
+ []
+
+
+Underfull \hbox (badness 1168) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀπόκειμαι, \TU/LinuxLibertineO(1)/m/
+it/10 things stored up, what is reserved,
+ []
+
+) (./bedrock_outputs/section41.tex
+Underfull \vbox (badness 2096) has occurred while \output is active []
+
+ [67]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [68]
+Overfull \vbox (4.24942pt too high) has occurred while \output is active []
+
+
+[69]
+Underfull \hbox (badness 1803) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἄτοπος, \TU/LinuxLibertineO(1)/m/it/
+10 absurd, unreasonable, \TU/LinuxLibertineO(1)/m/n/10 nom. sg. neut.
+ []
+
+) (./bedrock_outputs/section42.tex
+Overfull \vbox (0.40231pt too high) has occurred while \output is active []
+
+
+[70]
+Overfull \hbox (14.92918pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 διϊκνέομαι, \TU/LinuxLibertineO(1)/m
+/it/10 penetrate, extend through, \TU/LinuxLibertineO(1)/m/n/10 pres. mid./pass
+.
+ []
+
+
+Underfull \hbox (badness 1728) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐπιφάνεια, \TU/LinuxLibertineO(1)/m/
+it/10 manifestation, appearance, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+
+Underfull \hbox (badness 2698) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 φανέρωσις, \TU/LinuxLibertineO(1)/m/
+it/10 manifestation, revelation, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+) (./bedrock_outputs/section43.tex
+Overfull \vbox (6.3857pt too high) has occurred while \output is active []
+
+
+[71]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [72]
+Overfull \hbox (15.13586pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 καλλίων, \TU/LinuxLibertineO(1)/m/it
+/10 more beautiful, nobler, \TU/LinuxLibertineO(1)/m/n/10 gen. pl. (comparative
+
+ []
+
+
+Underfull \hbox (badness 1122) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 γινώσκω, \TU/LinuxLibertineO(1)/m/it
+/10 know, understand, \TU/LinuxLibertineO(1)/m/n/10 3rd pl. pres. act.
+ []
+
+
+Overfull \hbox (12.28255pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐγγύς, \TU/LinuxLibertineO(1)/m/it/1
+0 more closely, nearer, \TU/LinuxLibertineO(1)/m/n/10 acc. sg. neut. comparativ
+e
+ []
+
+
+Underfull \hbox (badness 1248) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 χειμάζω, \TU/LinuxLibertineO(1)/m/it
+/10 being storm-tossed, troubled, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+
+Underfull \hbox (badness 2393) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀνομοιότης, \TU/LinuxLibertineO(1)/m
+/it/10 dissimilarity, unlikeness, \TU/LinuxLibertineO(1)/m/n/10 gen. sg.
+ []
+
+) (./bedrock_outputs/section44.tex
+Overfull \vbox (6.40785pt too high) has occurred while \output is active []
+
+
+[73]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [74]
+Underfull \hbox (badness 1527) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 συμπλέκω, \TU/LinuxLibertineO(1)/m/i
+t/10 having been intertwined, \TU/LinuxLibertineO(1)/m/n/10 aor. pass.
+ []
+
+
+Underfull \hbox (badness 1077) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ὑποπτεύω, \TU/LinuxLibertineO(1)/m/i
+t/10 suspecting, fearing, \TU/LinuxLibertineO(1)/m/n/10 pres. act. ptcp.
+ []
+
+
+Underfull \hbox (badness 1337) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀμίαντος, \TU/LinuxLibertineO(1)/m/i
+t/10 asbestos, fireproof material, \TU/LinuxLibertineO(1)/m/n/10 dat. sg.
+ []
+
+
+Underfull \hbox (badness 1810) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀφανίζω, \TU/LinuxLibertineO(1)/m/it
+/10 being made to disappear, destroyed,
+ []
+
+) (./bedrock_outputs/section45.tex
+Underfull \vbox (badness 2096) has occurred while \output is active []
+
+ [75]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [76]
+Overfull \hbox (1.10754pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 οὐκοῦν, \TU/LinuxLibertineO(1)/m/it/
+10 therefore, consequently, \TU/LinuxLibertineO(1)/m/n/10 inferential particle|
+ 
+ []
+
+) (./bedrock_outputs/section46.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [77]
+Underfull \vbox (badness 5878) has occurred while \output is active []
+
+ [78]
+Underfull \hbox (badness 1092) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 μαντεῖον, \TU/LinuxLibertineO(1)/m/i
+t/10 oracle, place of divination, \TU/LinuxLibertineO(1)/m/n/10 nom. pl.
+ []
+
+
+Underfull \hbox (badness 2343) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἄφθαρτος, \TU/LinuxLibertineO(1)/m/i
+t/10 incorruptible, imperishable, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+) (./bedrock_outputs/section47.tex
+Underfull \vbox (badness 7540) has occurred while \output is active []
+
+ [79]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [80]
+Underfull \hbox (badness 1112) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐπιφάνεια, \TU/LinuxLibertineO(1)/m/
+it/10 appearance, manifestation, \TU/LinuxLibertineO(1)/m/n/10 gen. sg.
+ []
+
+) (./bedrock_outputs/section48.tex
+Underfull \vbox (badness 7540) has occurred while \output is active []
+
+ [81])
+(./bedrock_outputs/section49.tex [82]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [83]
+Underfull \hbox (badness 3058) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 σωφροσύνη, \TU/LinuxLibertineO(1)/m/
+it/10 self-control, moderation, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+) (./bedrock_outputs/section50.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [84]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [85]
+Underfull \hbox (badness 1112) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐπι·δείκνυμι, \TU/LinuxLibertineO(1)
+/m/it/10 display, demonstrate, \TU/LinuxLibertineO(1)/m/n/10 3rd pl. aor.
+ []
+
+
+Underfull \hbox (badness 1521) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 παράδοξος, \TU/LinuxLibertineO(1)/m/
+it/10 paradoxical, astonishing, \TU/LinuxLibertineO(1)/m/n/10 nom./acc.
+ []
+
+) (./bedrock_outputs/section51.tex
+Underfull \vbox (badness 7540) has occurred while \output is active []
+
+ [86]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [87]
+Underfull \hbox (badness 2142) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 σωφροσύνη, \TU/LinuxLibertineO(1)/m/
+it/10 self-control, moderation, \TU/LinuxLibertineO(1)/m/n/10 gen. sg.
+ []
+
+
+Underfull \hbox (badness 1953) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 καταθύμιος, \TU/LinuxLibertineO(1)/m
+/it/10 agreeable, pleasing, \TU/LinuxLibertineO(1)/m/n/10 nom./acc. pl.
+ []
+
+) (./bedrock_outputs/section52.tex [88]
+Underfull \hbox (badness 1264) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 πρυτανεύω, \TU/LinuxLibertineO(1)/m/
+it/10 preside over, establish, \TU/LinuxLibertineO(1)/m/n/10 pres. pass.
+ []
+
+
+Underfull \hbox (badness 3199) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 σωφροσύνη, \TU/LinuxLibertineO(1)/m/
+it/10 self-control, temperance, \TU/LinuxLibertineO(1)/m/n/10 dat. sg.
+ []
+
+) (./bedrock_outputs/section53.tex
+Overfull \vbox (0.40231pt too high) has occurred while \output is active []
+
+
+[89]) (./bedrock_outputs/section54.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [90]
+Overfull \vbox (4.10089pt too high) has occurred while \output is active []
+
+
+[91]
+Underfull \hbox (badness 2617) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐνανθρώπησις, \TU/LinuxLibertineO(1)
+/m/it/10 incarnation, becoming human,
+ []
+
+
+Underfull \hbox (badness 1728) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀπάθεια, \TU/LinuxLibertineO(1)/m/it
+/10 impassibility, freedom from suffering,
+ []
+
+
+Overfull \hbox (14.56584pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 κατόρθωμα, \TU/LinuxLibertineO(1)/m/
+it/10 achievement, accomplishment, \TU/LinuxLibertineO(1)/m/n/10 nom./acc.
+ []
+
+
+Overfull \hbox (7.5292pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ὑπερεκπλήσσομαι, \TU/LinuxLibertineO
+(1)/m/it/10 be utterly astonished, be amazed
+ []
+
+) (./bedrock_outputs/section55.tex
+Overfull \vbox (6.3857pt too high) has occurred while \output is active []
+
+
+[92]
+Underfull \hbox (badness 1270) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 περιλείπω, \TU/LinuxLibertineO(1)/m/
+it/10 leave remaining, survive, \TU/LinuxLibertineO(1)/m/n/10 nom. sg.
+ []
+
+
+Underfull \hbox (badness 1112) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἐπιφάνεια, \TU/LinuxLibertineO(1)/m/
+it/10 manifestation, appearance, \TU/LinuxLibertineO(1)/m/n/10 gen. sg.
+ []
+
+) (./bedrock_outputs/section56.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [93]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [94]
+Underfull \hbox (badness 1132) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 χαρακτήρ, \TU/LinuxLibertineO(1)/m/i
+t/10 character, essential nature, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+
+Underfull \hbox (badness 3240) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἀφθαρσία, \TU/LinuxLibertineO(1)/m/i
+t/10 incorruption, immortality, \TU/LinuxLibertineO(1)/m/n/10 acc. sg.
+ []
+
+) (./bedrock_outputs/section57.tex [95]
+Overfull \hbox (7.36919pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 προαπονίπτω, \TU/LinuxLibertineO(1)/
+m/it/10 wash beforehand, cleanse in advance,
+ []
+
+
+Overfull \hbox (23.41919pt too wide) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 προαποπλύνω, \TU/LinuxLibertineO(1)/
+m/it/10 wash off beforehand, cleanse thoroughly,
+ []
+
+
+Underfull \hbox (badness 2426) in paragraph at lines 3--3
+[][]$[]$[][]|\TU/LinuxLibertineO(1)/m/n/10 ἑτοιμάζω, \TU/LinuxLibertineO(1)/m/i
+t/10 prepare, make ready, \TU/LinuxLibertineO(1)/m/n/10 3rd sg. perf.
+ []
+
+) [96]
+LaTeX Info: Redefining \rmfamily on input line 183.
+LaTeX Info: Redefining \sffamily on input line 183.
+LaTeX Info: Redefining \ttfamily on input line 183.
+The property list \polyglossia@langsetup contains the pairs (without outer
+braces):
+>  {latex/script}  =>  {latin}
+>  {latex/lcscript}  =>  {latin}
+>  {latex/scripttag}  =>  {}
+>  {latex/language}  =>  {Latex}
+>  {latex/langtag}  =>  {ENG}
+>  {latex/bcp47}  =>  {}
+>  {latex/hyphennames}  =>  {english}
+>  {latex/direction}  =>  {LR}
+>  {latex/hyphenmins}  =>  {2,3}
+>  {latex/frenchspacing}  =>  {false}
+>  {latex/indentfirst}  =>  {false}
+>  {latex/fontsetup}  =>  {true}
+>  {latex/envname}  =>  {latex}
+>  {latex/babelname}  =>  {latex}
+>  {latex/localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {latex/Localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {english/script}  =>  {latin}
+>  {english/lcscript}  =>  {latin}
+>  {english/scripttag}  =>  {}
+>  {english/language}  =>  {English}
+>  {english/langtag}  =>  {ENG}
+>  {english/bcp47}  =>  {en-US}
+>  {english/hyphennames}  =>  {english,american,usenglish,USenglish}
+>  {english/direction}  =>  {LR}
+>  {english/hyphenmins}  =>  {2,3}
+>  {english/frenchspacing}  =>  {false}
+>  {english/indentfirst}  =>  {false}
+>  {english/fontsetup}  =>  {true}
+>  {english/envname}  =>  {english}
+>  {english/babelname}  =>  {american}
+>  {english/localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {english/Localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {greek/script}  =>  {Greek}
+>  {greek/lcscript}  =>  {greek}
+>  {greek/scripttag}  =>  {grek}
+>  {greek/language}  =>  {Greek}
+>  {greek/langtag}  =>  {ELL}
+>  {greek/bcp47}  =>  {el-monoton}
+>  {greek/hyphennames}  =>  {}
+>  {greek/direction}  =>  {LR}
+>  {greek/hyphenmins}  =>  {2,3}
+>  {greek/frenchspacing}  =>  {true}
+>  {greek/indentfirst}  =>  {true}
+>  {greek/fontsetup}  =>  {true}
+>  {greek/envname}  =>  {greek}
+>  {greek/babelname}  =>  {greek}
+>  {greek/localnumeral}  =>  {greeknumerals}
+>  {greek/Localnumeral}  =>  {Greeknumerals}
+>  {latin/script}  =>  {latin}
+>  {latin/lcscript}  =>  {latin}
+>  {latin/scripttag}  =>  {}
+>  {latin/language}  =>  {Latin}
+>  {latin/langtag}  =>  {LAT}
+>  {latin/bcp47}  =>  {la}
+>  {latin/hyphennames}  =>  {}
+>  {latin/direction}  =>  {LR}
+>  {latin/hyphenmins}  =>  {2,2}
+>  {latin/frenchspacing}  =>  {true}
+>  {latin/indentfirst}  =>  {false}
+>  {latin/fontsetup}  =>  {true}
+>  {latin/envname}  =>  {latin}
+>  {latin/babelname}  =>  {latin}
+>  {latin/localnumeral}  =>  {polyglossia@C@localnumeral}
+>  {latin/Localnumeral}  =>  {polyglossia@C@localnumeral}.
+ [97] (./_main.aux
+LaTeX Info: Redefining \rmfamily on input line 24.
+LaTeX Info: Redefining \sffamily on input line 24.
+LaTeX Info: Redefining \ttfamily on input line 24.
+LaTeX Info: Redefining \rmfamily on input line 32.
+LaTeX Info: Redefining \sffamily on input line 32.
+LaTeX Info: Redefining \ttfamily on input line 32.
+LaTeX Info: Redefining \rmfamily on input line 4395.
+LaTeX Info: Redefining \sffamily on input line 4395.
+LaTeX Info: Redefining \ttfamily on input line 4395.
+)
+Package rerunfilecheck Info: File `_main.out' has not changed.
+(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
+ ) 
+Here is how much of TeX's memory you used:
+ 19970 strings out of 476191
+ 402569 string characters out of 5812073
+ 879423 words of memory out of 5000000
+ 40340 multiletter control sequences out of 15000+600000
+ 474542 words of font info for 72 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 73i,11n,85p,10301b,685s stack positions out of 5000i,500n,10000p,200000b,80000s
+
+Output written on _main.pdf (97 pages).

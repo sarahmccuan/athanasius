@@ -1,0 +1,4 @@
+boto3
+greek-normalisation
+
+# uv pip install -r requirements.txt

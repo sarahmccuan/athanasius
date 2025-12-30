@@ -1,0 +1,185 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\usepackage[margin=1in]{geometry}
+\usepackage{fancyhdr}
+\usepackage{ragged2e}
+\usepackage{hyperref}
+
+% Spacing
+\usepackage{setspace}
+\AtBeginDocument{\onehalfspacing}
+
+\setcounter{tocdepth}{1} % for table of contents
+
+
+% reledmac & related
+\usepackage[noend,nocritical,noeledsec,noledgroup,series={A,B}]{reledmac}
+
+\arrangementX[A]{twocol}
+\arrangementX[B]{normal}
+
+% disable line numbers
+\numberlinefalse
+
+\beforenotesX{1.5em}
+
+% % stanza poetry stuff & numbering
+% \setlength{\stanzaindentbase}{2em}
+% \setstanzaindents{1,0,2,2} % in pairs: line 1, 0 indent, line 2, 2 indent, etc. 
+% \setcounter{stanzaindentsrepetition}{1}
+% \numberstanzatrue
+
+% \renewcommand*{\thefootnoteB}{\roman{footnoteB}}
+
+% 
+% \widthX{\columnwidth+\marginparsep}
+\widthX{\columnwidth}
+
+\makeatletter
+   \bhooknoteX{\setstretch {\setspace@singlespace}}
+   \bhookgroupX{\setstretch {\setspace@singlespace}}
+\makeatother
+
+\rightnoteupfalse
+
+\AtBeginDocument{
+  \maxhnotesX{0.8\textheight}
+}
+
+\colalignX{\justifying}
+
+% Set up Greek and Latin
+\setdefaultlanguage{english}
+\setotherlanguage{greek}
+\setotherlanguage{latin}
+
+% Font setup - using Linux Libertine which has excellent Greek support
+\setmainfont{Linux Libertine O}
+\newfontfamily\greekfont{Linux Libertine O}
+
+% Header setup
+\pagestyle{fancy}
+\setlength{\headheight}{16pt}
+\fancyhf{}
+\fancyhead[C]{On the Incarnation (Athanasius of Alexandria)}
+\fancyfoot[C]{\thepage}
+
+
+\usepackage{perpage}
+
+\MakePerPage{footnoteA}
+\MakePerPage{footnoteB}
+
+% \makeatletter
+% \let\footnoteAlist\relax
+
+% \newcommand{\onlyonefootnoteA}[1]{%
+%   \edef\temp@canonical{\detokenize{#1}}%
+%   \edef\temp@key{\thepage-\temp@canonical}%
+%   % \typeout{DEBUG: Checking \temp@key}%
+%   \expandafter\ifx\csname footnoteAlist@\temp@key\endcsname\relax
+%     % \typeout{DEBUG: NOT FOUND - adding new}%
+%     \listgadd{\footnoteAlist}{\temp@key}%
+%     \footnoteA{#1}%
+%     \expandafter\xdef\csname lastfootnoteAnum\endcsname{\thefootnoteA}%
+%     \expandafter\gdef\csname footnoteAlist@\temp@key\endcsname{1}%
+%   \else
+%     % \typeout{DEBUG: FOUND - reusing}%
+%     \textsuperscript{\csname lastfootnoteAnum\endcsname}%
+%   \fi
+% }
+% \makeatother
+
+% \bhookgroupX[A]{%
+%   \global\let\footnoteAlist\relax
+%   \global\let\lastfootnoteAnum\relax
+% }
+
+
+% content follows:
+
+\title{\textbf{On the Incarnation}\\
+\vspace{0.5cm}
+\large{Athanasius of Alexandria}\\
+\normalsize{Greek Learner Text with Vocabulary Glosses}}
+
+\author{}
+\date{}
+
+\begin{document}
+\flushbottom
+
+\maketitle
+
+\newpage
+\input{preface.tex}
+\newpage
+
+\begin{greek}
+\raggedright
+
+\input{bedrock_outputs/section01}
+\input{bedrock_outputs/section02}
+\input{bedrock_outputs/section03}
+\input{bedrock_outputs/section04}
+\input{bedrock_outputs/section05}
+\input{bedrock_outputs/section06}
+\input{bedrock_outputs/section07}
+\input{bedrock_outputs/section08}
+\input{bedrock_outputs/section09}
+\input{bedrock_outputs/section10}
+\input{bedrock_outputs/section11}
+\input{bedrock_outputs/section12}
+\input{bedrock_outputs/section13}
+\input{bedrock_outputs/section14}
+\input{bedrock_outputs/section15}
+\input{bedrock_outputs/section16}
+\input{bedrock_outputs/section17}
+\input{bedrock_outputs/section18}
+\input{bedrock_outputs/section19}
+\input{bedrock_outputs/section20}
+\input{bedrock_outputs/section21}
+\input{bedrock_outputs/section22}
+\input{bedrock_outputs/section23}
+\input{bedrock_outputs/section24}
+\input{bedrock_outputs/section25}
+\input{bedrock_outputs/section26}
+\input{bedrock_outputs/section27}
+\input{bedrock_outputs/section28}
+\input{bedrock_outputs/section29}
+\input{bedrock_outputs/section30}
+\input{bedrock_outputs/section31}
+\input{bedrock_outputs/section32}
+\input{bedrock_outputs/section33}
+\input{bedrock_outputs/section34}
+\input{bedrock_outputs/section35}
+\input{bedrock_outputs/section36}
+\input{bedrock_outputs/section37}
+\input{bedrock_outputs/section38}
+\input{bedrock_outputs/section39}
+\input{bedrock_outputs/section40}
+\input{bedrock_outputs/section41}
+\input{bedrock_outputs/section42}
+\input{bedrock_outputs/section43}
+\input{bedrock_outputs/section44}
+\input{bedrock_outputs/section45}
+\input{bedrock_outputs/section46}
+\input{bedrock_outputs/section47}
+\input{bedrock_outputs/section48}
+\input{bedrock_outputs/section49}
+\input{bedrock_outputs/section50}
+\input{bedrock_outputs/section51}
+\input{bedrock_outputs/section52}
+\input{bedrock_outputs/section53}
+\input{bedrock_outputs/section54}
+\input{bedrock_outputs/section55}
+\input{bedrock_outputs/section56}
+\input{bedrock_outputs/section57}
+
+
+
+
+\end{greek}
+
+\end{document}

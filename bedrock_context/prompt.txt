@@ -1,0 +1,9 @@
+- Help set the Athanasius On the Incarnation text for publishing using reledmac in LaTeX
+- Parse the following Greek text to identify lemmas
+- Create concise vocabulary glosses for all words that are not forms of words found in the GLOSSARY list. 
+- Provide ONLY context-appropriate glosses for the text rather than the most common gloss for any lemma
+- Generate glosses with grammatical parsing.
+- Footnote format: "\footnoteA{λέγω, \textit{say, speak,} 3rd sg. impf. act. ind.}"
+- Do not include any other LaTeX elements like \begin{greek} or \raggedright.
+- Do NOT wrap the latex code in quotes!
+- Follow the templating format and instructions.
